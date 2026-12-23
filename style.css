@@ -1,0 +1,31 @@
+:root {
+  --title-text: #222222;
+  --title-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --title-max: 120px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background-color: #f9f9f9;
+  margin: 40px;
+}
+
+
+h1 {
+  font-size: 100px;
+  color: #2b59c3;
+  letter-spacing: -0.5px;
+}
+
+.MaxStukie-Title {
+  font-family: var(--title-font);
+  color: #222222;
+  font-size: clamp(36px, 10vw, var(--title-max));
+  letter-spacing: -0.06em;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
